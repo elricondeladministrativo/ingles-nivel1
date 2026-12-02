@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inglés Nivel 1</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#14233a">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Inglés N1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="top">
+  <button class="back" id="back" aria-label="Volver" hidden>←</button>
+  <h1 id="titulo">Inglés Nivel 1</h1>
+  <span id="timer" class="timer" hidden></span>
+  <span id="estado" class="chip">🔒</span>
+</header>
+<main id="vista"></main>
+<nav class="tabs">
+  <a href="#temas" data-tab="temas"><span>📘</span>Temas</a>
+  <a href="#practica" data-tab="practica"><span>✏️</span>Práctica</a>
+  <a href="#examenes" data-tab="examenes"><span>📝</span>Exámenes</a>
+  <a href="#writing" data-tab="writing"><span>✍️</span>Writing</a>
+  <a href="#speaking" data-tab="speaking"><span>🗣️</span>Speaking</a>
+</nav>
+<script src="temario/temas.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

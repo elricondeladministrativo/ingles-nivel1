@@ -1,0 +1,6 @@
+# Material de la escuela y de los libros: no va al repositorio público.
+privado/
+servidor/usuarios.json
+servidor/.env
+node_modules/
+.claude/
